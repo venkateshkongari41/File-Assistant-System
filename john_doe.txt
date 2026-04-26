@@ -1,0 +1,12 @@
+John Doe
+
+Professional Summary:
+Experienced software developer with 5+ years building Python applications and REST APIs. Skilled in automation, data analysis, and team collaboration.
+
+Experience:
+- Developed Python microservices using Flask and FastAPI.
+- Built ETL pipelines to process CSV and JSON resume data.
+- Improved CI/CD workflows using GitHub Actions.
+
+Skills:
+Python, SQL, Git, Docker, NLP, pandas, REST APIs

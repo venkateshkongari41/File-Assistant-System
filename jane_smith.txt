@@ -1,0 +1,12 @@
+Jane Smith
+
+Professional Summary:
+Senior data analyst with a strong focus on Python, SQL, and machine learning. Proven ability to translate business requirements into actionable insights.
+
+Experience:
+- Created dashboards and reports using Power BI and Python.
+- Performed data cleaning, transformation, and statistical modeling.
+- Collaborated with cross-functional teams to deliver analytics projects.
+
+Skills:
+Python, SQL, Tableau, Excel, machine learning, statistics

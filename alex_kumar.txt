@@ -1,0 +1,12 @@
+Alex Kumar
+
+Professional Summary:
+Front-end engineer with extensive experience in JavaScript, React, and responsive web design. Passionate about user experience and accessible interfaces.
+
+Experience:
+- Built React applications and component libraries.
+- Partnered with designers to deliver polished UI experiences.
+- Used Python scripts to automate build and test processes.
+
+Skills:
+JavaScript, React, HTML/CSS, Python, automation, UX

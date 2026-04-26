@@ -1,0 +1,12 @@
+Maria Garcia
+
+Professional Summary:
+Technical writer and project coordinator with experience managing documentation for software teams. Comfortable working with Python developers to produce clear technical content.
+
+Experience:
+- Wrote user guides and API documentation for SaaS products.
+- Coordinated documentation reviews and release cycles.
+- Supported content creation using Markdown and plain text formats.
+
+Skills:
+Technical writing, project management, documentation, Python, communication
